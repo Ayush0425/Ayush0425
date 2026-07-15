@@ -5,7 +5,7 @@
 - 🚀 Building **NexMeet**
 - 💸 Creator of **ExpenseOS**
 - 🌱 Currently learning **System Design & Cloud**
-- 📚 Solved **50+ DSA Problems**
+- 📚 Solved **100+ DSA Problems**
 - 🎯 Open to Software Development Opportunities
 
 ---
@@ -42,10 +42,20 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Dashboard
 
-![Ayush's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ayush0425&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush0425&layout=compact&theme=tokyonight)
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ayush0425&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Ayush0425&theme=tokyonight)
+<img width="48%" src="https://streak-stats.demolab.com?user=Ayush0425&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush0425&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
