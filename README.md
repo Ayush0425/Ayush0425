@@ -4,7 +4,7 @@
 
 - 🚀 Building **NexMeet**
 - 💸 Creator of **ExpenseOS**
-- 🌱 Currently learning **System Design & Cloud**
+- 🌱 Currently learning **System Design & Web Dev**
 - 📚 Solved **100+ DSA Problems**
 - 🎯 Open to Software Development Opportunities
 
